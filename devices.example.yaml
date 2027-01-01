@@ -1,0 +1,12 @@
+devices:
+  - alias: "fw-01-dc1"
+    host: "192.168.1.1"
+    platform: "fortinet"
+    site: "dc1"
+    vault_ref: "fw-01-dc1"
+  - alias: "swc-01-site1"
+    host: "192.168.10.2"
+    port: 22
+    platform: "cisco_ios"
+    site: "site1"
+    vault_ref: "swc-01-site1"

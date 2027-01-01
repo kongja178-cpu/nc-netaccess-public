@@ -1,0 +1,15 @@
+devices.yaml
+devices.yaml.*
+vault/
+*.kdbx
+*.keyx
+audit/
+*.csv
+__pycache__/
+.env*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets/
+*.log
